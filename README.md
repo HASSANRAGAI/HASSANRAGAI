@@ -44,6 +44,8 @@ A real-time market-data platform for EGX / Tadawul / Nordic-scale trading. One g
 
 A thin bundle of reusable packages: result types, API responses, exception handling, Serilog logging, and OpenAPI basics. Built so every new app starts from proven pieces instead of from zero.
 
+First package live: [ZhEaIsNsAaBn.LayerResponse 0.9.0 on NuGet](https://www.nuget.org/packages/ZhEaIsNsAaBn.LayerResponse). The design line is public back to 2020 — `Return<T>` → Libraries.V1 → Essentials — with the earlier generations archived on GitHub, original commit history intact.
+
 ### ZhEaIsNsAaBn.Sql — a neutral data layer
 
 ADO.NET-based query model with SQL Server and PostgreSQL dialects, plus DataQuery — a JSON query definition with catalog, joins, soft-delete filtering, and validation that returns every error with its JSON path. Parameters only, never values written into SQL text.
